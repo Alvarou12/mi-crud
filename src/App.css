@@ -1,13 +1,84 @@
-.App { max-width: 700px; margin: 40px auto; padding: 25px; background: #fff; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
-h1 { text-align: center; color: #2c3e50; }
-.form-container, .list-container { margin-bottom: 25px; padding: 20px; background: #f8f9fa; border-radius: 10px; }
-input { padding: 12px; width: 70%; border: 2px solid #ddd; border-radius: 8px; }
-button { padding: 12px 18px; border: none; border-radius: 8px; cursor: pointer; margin-left: 8px; }
+.App {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(145deg, #ffffff, #f8f9ff);
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 35px;
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.form-container {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+input {
+  padding: 14px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  transition: all 0.3s ease;
+  width: 68%;
+}
+
+input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.15);
+  outline: none;
+}
+
+button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
 .btn-add { background: #3498db; color: white; }
+.btn-add:hover { background: #2980b9; transform: translateY(-2px); }
+
 .btn-edit { background: #27ae60; color: white; }
+.btn-edit:hover { background: #219653; }
+
 .btn-delete { background: #e74c3c; color: white; }
-.btn-clear { background: #95a5a6; color: white; display: block; margin: 15px auto; }
-.item { display: flex; align-items: center; padding: 12px; background: white; margin: 8px 0; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
-.item.completed span { text-decoration: line-through; color: #7f8c8d; }
-.search { width: 100% !important; margin-bottom: 15px; }
-.counter { text-align: center; font-weight: bold; color: #7f8c8d; }
+.btn-delete:hover { background: #c0392b; }
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  background: white;
+  margin: 10px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  transition: all 0.2s;
+}
+
+.item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.item.completed span {
+  text-decoration: line-through;
+  color: #95a5a6;
+}
+
+.search {
+  width: 100% !important;
+  margin-bottom: 20px;
+}
